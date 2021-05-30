@@ -8,3 +8,9 @@ Já em um segunda classificação, são agrupados os software que constituem imp
 
 * O conceito de manutenibilidade, também conhecida como mantenabilidade, é essencial para os processos de manutenção industrial. Ela também é capaz de assegurar a qualidade dos produtos e serviços da empresa. É ela que garante maior segurança e facilidade na execução dos serviços de manutenção, bem como outros benefícios. François Monchy, grande nome na área da manutenção, coloca a manutenibilidade, como a probabilidade de um equipamento com falhas ser reparado dentro de um tempo pré estabelecido. Uma outra definição possível para a manutenibilidade é a estratégia que permite a não repetição de erros e falhas nos processos de manutenção. Dessa forma, ela pode ser vista como um conceito que permite uma dinâmica de melhoramento e otimização da manutenção, gerando uma gestão de manutenção cada vez mais eficaz.
 
+#Corretiva
+
+#Adaptativa
+
+#Perfectiva
+
