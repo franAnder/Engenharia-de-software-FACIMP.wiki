@@ -1,0 +1,9 @@
+Métricas de software são parâmetros para medição do desempenho de software. Uma métrica é um padrão de medida do grau, em que o sistema ou processo de software é dotado de uma dada propriedade.
+
+Ainda que uma métrica não seja uma medida (as métricas são funções, enquanto as medidas são números obtidos pela aplicação da métrica), muitas vezes os dois termos são usados como sinônimos. Dado que as medições quantitativas são essenciais em todas as ciências, há um esforço contínuo dos profissionais e teóricos da ciência da computação para adotar abordagens similares no desenvolvimento de software. A meta é obter medições objetivas, reprodutíveis e quantificáveis, que podem ter inúmeras aplicações valiosas no planejamento de cronograma e orçamento, na estimativa de custos, em _quality assurance_, testes, depuração de software, otimização do desempenho do software e do pessoal envolvido nas tarefas. Algumas métricas no processo de engenharia de software são diretas e indiretas. As diretas são o custo e o esforço aplicado ao desenvolvimento e manutenção do software e do produto, a quantidade de linhas de códigos produzidas e o total de defeitos registrados durante o determinado período de tempo. Porém, a qualidade e a funcionalidade do software, ou a sua capacidade de manutenção, são mais difíceis de serem avaliadas e só podem ser medidas de forma indireta.
+
+Ao gerencias projetos de desenvolvimento de software, muitas atividades levam á necessidade de quantificar o que será desenvolvido. O tamanho do software é a base para outras medidas e valores importantes, como custos, prazo, desempenho e qualidade. Utilizar métricas é uma prática essencial para uma boa gestão. Uma bia métrica é aquela que permite a construção de indicadores que facilitam a tomada de decisão sem que sua confiabilidade seja questionada.
+
+
+# Métricas de processos
+# Métricas de produto
