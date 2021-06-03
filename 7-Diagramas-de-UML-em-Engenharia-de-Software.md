@@ -1,4 +1,4 @@
-http://2.bp.blogspot.com/-4LSQp22k7TE/T6Hxgv_uxWI/AAAAAAAAA0E/L4qVi7Whq94/s1600/diagrama-de-clases6.jpg
+![](http://2.bp.blogspot.com/-4LSQp22k7TE/T6Hxgv_uxWI/AAAAAAAAA0E/L4qVi7Whq94/s1600/diagrama-de-clases6.jpg)
 
 # O que são
 
