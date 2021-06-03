@@ -9,8 +9,10 @@ Já em um segunda classificação, são agrupados os software que constituem imp
 * O conceito de manutenibilidade, também conhecida como mantenabilidade, é essencial para os processos de manutenção industrial. Ela também é capaz de assegurar a qualidade dos produtos e serviços da empresa. É ela que garante maior segurança e facilidade na execução dos serviços de manutenção, bem como outros benefícios. François Monchy, grande nome na área da manutenção, coloca a manutenibilidade, como a probabilidade de um equipamento com falhas ser reparado dentro de um tempo pré estabelecido. Uma outra definição possível para a manutenibilidade é a estratégia que permite a não repetição de erros e falhas nos processos de manutenção. Dessa forma, ela pode ser vista como um conceito que permite uma dinâmica de melhoramento e otimização da manutenção, gerando uma gestão de manutenção cada vez mais eficaz.
 
 # Corretiva
+Bastante comum em todos os tipos de software, a manutenção corretiva tem a clara finalidade de promover correções em bugs ou qualquer elemento do código que não esteja funcionando de maneira satisfatória. São falhas existentes desde as primeiras etapas de engenharia e que, por motivos diversos, só foram identificadas após a entrega.
 
 # Adaptativa
+Modificações adaptativas são necessárias quando o software tem de cumprir novos requisitos. Esses requisitos são decorrentes de mudanças no ambiente em que o programa é executado, do surgimento de ameaças cibernéticas de leis ou normas técnicas nas quais ele se enquadra.
 
 # Perfectiva
-
+Modificações não previstas no documento de requisitos original do software. Tem por intuito melhorar a qualidade do software, acrescentando novas funcionalidades, melhorando seu desempenho, ou até mesmo modificando seu código-fonte buscando obter melhor legibilidade ou adequação e alguns paradigmas de programação.
