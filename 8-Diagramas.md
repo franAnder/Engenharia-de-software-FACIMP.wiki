@@ -1,7 +1,7 @@
 Diagrama é uma representação gráfica usada para demonstrar um esquema simplificado ou um resumo. Normalmente é formado por palavras-chaves ou conceitos que são ligados por linhas e setas que definem o raciocínio a ser seguido para que seja possível entender o tema. A palavra tem origem do termo latino diagramma.atis. Podem ser sinônimos: gráfico, desenho, esquema, figura e esboço. Os diagramas são frequentemente usados como ferramenta de estudo, já que se sabe que a assimilação de conteúdos acontece mais facilmente através de esquemas e representações gráficas. Também pode ser usado para demonstrar o fluxo organizacional de uma empresa 
 
 # 1 Casos de Uso com Exemplos
-(https://vignette.wikia.nocookie.net/adsi/images/7/72/Diagrama-casos-de-uso.png/revision/latest?cb=20130617033356)[]!
+![](https://vignette.wikia.nocookie.net/adsi/images/7/72/Diagrama-casos-de-uso.png/revision/latest?cb=20130617033356)
 O objetivo do diagrama de casos de uso da UML é demonstrar as diferentes maneiras que o usuário pode interagir com um sistema. O diagrama de casos de uso auxilia no levantamento dos requisitos funcionais do sistema, descrevendo um conjunto de funcionalidades do sistema e suas interações com  elementos externos entre si. Esse diagrama documenta o que um sistema faz do ponto de vista do usuário. Em outras palavras, ele descreve as principais funcionalidades do sistema e a interação dessas funcionalidades com os usuários do mesmo sistema. 
 
 # 2 Diagrama de Classes com Exemplos
