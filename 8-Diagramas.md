@@ -17,6 +17,8 @@ Diagramas de Casos de Uso são compostos basicamente por quatro partes:
 * Comunicação: é o que liga um ator com um caso de uso
 
 # 2 Diagrama de Classes com Exemplos
+![](https://upload.wikimedia.org/wikipedia/commons/f/f0/Diagrama_de_Classes_com_duas_classes.png)
+
 Um diagrama de classes é uma representação da estrutura e relação das classes que servem de modelo para objetos. Podemos afirmar de maneira mais simples que seria um conjunto de objetos com as mesmas características, assim saberemos identificar objetos e agrupá-los, de forma e encontrar suas respectivas classes. Na Unified Modeling Language(UML) em diagrama de classe, uma classe é representada por um triângulo com três divisões, são elas: O nome da classe, seus atributos e por fim o método    
 
 # 3 Diagrama de Objetos com Exemplos
